@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Placeholder illustration: a rising sun over an open book">
+<!-- Placeholder until the final illustration of Akechi is ready -->
+<circle cx="80" cy="70" r="34" fill="#f59e0b"/>
+<g stroke="#f59e0b" stroke-width="5" stroke-linecap="round"><line x1="80" y1="18" x2="80" y2="28"/><line x1="36" y1="40" x2="44" y2="47"/><line x1="124" y1="40" x2="116" y2="47"/><line x1="24" y1="72" x2="34" y2="72"/><line x1="136" y1="72" x2="126" y2="72"/></g>
+<path d="M20 100 Q50 88 80 104 Q110 88 140 100 V138 Q110 126 80 142 Q50 126 20 138 Z" fill="#fff" stroke="#c2410c" stroke-width="4" stroke-linejoin="round"/>
+<line x1="80" y1="104" x2="80" y2="142" stroke="#c2410c" stroke-width="4"/>
+</svg>
