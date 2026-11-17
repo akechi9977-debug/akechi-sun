@@ -1,0 +1,52 @@
+:root {
+  --ink: #22303c;
+  --muted: #5b6b78;
+  --accent: #c2410c;
+  --accent-soft: #fff4ec;
+  --bg: #fffdf9;
+  --line: #e8e1d8;
+  --radius: 12px;
+  font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--bg); line-height: 1.8; }
+a { color: var(--accent); }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+/* header and nav */
+.site-header { border-bottom: 1px solid var(--line); background: #fff; }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding-top: 12px; padding-bottom: 12px; }
+.logo { font-weight: 800; letter-spacing: .08em; text-decoration: none; color: var(--ink); }
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 14px; margin: 0; padding: 0; }
+nav a { text-decoration: none; color: var(--muted); font-size: .95rem; }
+nav a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+.lang-switch { font-size: .9rem; }
+
+/* content */
+main { padding: 40px 0 60px; }
+h1 { font-size: 1.9rem; line-height: 1.4; }
+h2 { margin-top: 2em; font-size: 1.35rem; }
+.hero { background: var(--accent-soft); border-radius: var(--radius); padding: 40px 28px; text-align: center; }
+.hero .slogan { font-size: 1.3rem; font-weight: 700; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 20px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: left; }
+.note { color: var(--muted); font-size: .9rem; }
+.todo { background: #fff8d6; border-left: 4px solid #e0b100; padding: 8px 12px; font-size: .9rem; }
+
+/* buttons */
+.btn { display: inline-block; background: var(--accent); color: #fff; padding: 12px 24px; border-radius: 999px; text-decoration: none; font-weight: 700; }
+.btn-outline { background: transparent; color: var(--accent); border: 2px solid var(--accent); }
+
+/* footer */
+.site-footer { border-top: 1px solid var(--line); padding: 20px 0; color: var(--muted); font-size: .85rem; text-align: center; }
+
+/* language chooser */
+.chooser { min-height: 100vh; display: grid; place-items: center; }
+.chooser-box { text-align: center; padding: 20px; }
+.brand { font-size: 2.6rem; letter-spacing: .12em; margin: 0; }
+.slogan span { color: var(--muted); font-size: .95rem; }
+.lang-buttons { display: flex; gap: 12px; justify-content: center; margin-top: 24px; }
+
+@media (max-width: 600px) { h1 { font-size: 1.5rem; } .hero { padding: 28px 16px; } }
