@@ -33,6 +33,7 @@ h2 { margin-top: 2em; font-size: 1.35rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 20px; }
 .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
 table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 12px; }
 th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: left; }
 ol li { margin-bottom: 4px; }
 .note { color: var(--muted); font-size: .9rem; }
