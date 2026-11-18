@@ -38,7 +38,7 @@
 2. **Name:** she wrote her full name. The site shows only "Akechi", as she asked.
 3. **Payment:** her FAQ lists PayPay and PayPal, but she said bank transfer and Stripe. Which ones are final?
 4. **Prices:** still drafts. Confirm them and the "options" for JLPT.
-5. **GitHub username:** she said "Akechi". Confirm the exact username for the transfer.
+5. **GitHub username:** <!-- TODO(Retro): Confirm Akechi's exact GitHub username for the later repo transfer (Phase P5). Her note mentioned "Akechi", but the account username must be confirmed before transfer. Do not put on public pages. --> TODO: Confirm exact GitHub username for repo transfer.
 
 ## Next steps
 1. Write the full text for every page in both languages.
