@@ -1,7 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Placeholder illustration: a rising sun over an open book">
-<!-- Placeholder until the final illustration of Akechi is ready -->
-<circle cx="80" cy="70" r="34" fill="#f59e0b"/>
-<g stroke="#f59e0b" stroke-width="5" stroke-linecap="round"><line x1="80" y1="18" x2="80" y2="28"/><line x1="36" y1="40" x2="44" y2="47"/><line x1="124" y1="40" x2="116" y2="47"/><line x1="24" y1="72" x2="34" y2="72"/><line x1="136" y1="72" x2="126" y2="72"/></g>
-<path d="M20 100 Q50 88 80 104 Q110 88 140 100 V138 Q110 126 80 142 Q50 126 20 138 Z" fill="#fff" stroke="#c2410c" stroke-width="4" stroke-linejoin="round"/>
-<line x1="80" y1="104" x2="80" y2="142" stroke="#c2410c" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="AKECHI-SUN Hero Placeholder Illustration: Sunrise arc over an open book">
+  <!-- Placeholder until official illustration from Akechi is provided -->
+  <!-- Background Glow -->
+  <circle cx="80" cy="80" r="76" fill="#F2F5F7"/>
+  
+  <!-- Sunrise Rays -->
+  <g stroke="#C69A43" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <line x1="80" y1="22" x2="80" y2="34"/>
+    <line x1="42" y1="36" x2="51" y2="45"/>
+    <line x1="118" y1="36" x2="109" y2="45"/>
+    <line x1="26" y1="72" x2="38" y2="72"/>
+    <line x1="134" y1="72" x2="122" y2="72"/>
+  </g>
+
+  <!-- Sun Disc & Sunrise Gold Arc -->
+  <path d="M 52 82 A 28 28 0 0 1 108 82 Z" fill="#F7EFDF" />
+  <path d="M 44 82 A 36 36 0 0 1 116 82" fill="none" stroke="#C69A43" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Open Book of Wisdom -->
+  <path d="M 24 100 Q 52 88 80 102 Q 108 88 136 100 L 136 132 Q 108 120 80 134 Q 52 120 24 132 Z" fill="#FFFFFF" stroke="#17324D" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Book Spine Center Line -->
+  <line x1="80" y1="102" x2="80" y2="134" stroke="#17324D" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Page Lines (Wisdom & Study) -->
+  <path d="M 38 108 Q 54 101 70 108" fill="none" stroke="#D8E0E5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 38 116 Q 54 109 70 116" fill="none" stroke="#D8E0E5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 90 108 Q 106 101 122 108" fill="none" stroke="#D8E0E5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 90 116 Q 106 109 122 116" fill="none" stroke="#D8E0E5" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Horizon Base Line -->
+  <line x1="16" y1="140" x2="144" y2="140" stroke="#C69A43" stroke-width="2" stroke-linecap="round"/>
 </svg>
