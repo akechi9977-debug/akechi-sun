@@ -9,9 +9,10 @@
   font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
+html, body { overflow-x: hidden; }
 body { margin: 0; color: var(--ink); background: var(--bg); line-height: 1.8; }
 a { color: var(--accent); }
-.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+.wrap { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 20px; }
 
 /* header and nav */
 .site-header { border-bottom: 1px solid var(--line); background: #fff; }
@@ -33,7 +34,8 @@ h2 { margin-top: 2em; font-size: 1.35rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 20px; }
 .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
 table { width: 100%; border-collapse: collapse; margin-top: 12px; }
-.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 12px; }
+.table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 12px; display: block; }
+.table-wrap table { min-width: 480px; width: 100%; }
 th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: left; }
 ol li { margin-bottom: 4px; }
 .note { color: var(--muted); font-size: .9rem; }
