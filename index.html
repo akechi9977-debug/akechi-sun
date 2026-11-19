@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AKECHI-SUN | 日本語オンラインレッスン / Online Japanese Lessons</title>
-<meta name="description" content="AKECHI-SUN: JLPT N2・N1対策と日本語オンラインレッスン / Online Japanese lessons and JLPT N2-N1 prep">
+<title>AKECHI-SUN | 言語を選択 / Select Language</title>
+<meta name="description" content="AKECHI-SUN 日本語オンラインレッスン・JLPT対策。言語を選択してください。Select language for online Japanese lessons and JLPT preparation.">
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 </head>
@@ -12,10 +12,22 @@
 <main class="chooser-box">
   <h1 class="brand">AKECHI-SUN</h1>
   <p class="slogan">明日への叡智を。<br><span>Wisdom for a Brighter Future</span></p>
+  <p id="ja-prompt" class="lang-hint" style="display: none;">日本語で表示しますか？</p>
   <div class="lang-buttons">
-    <a class="btn" href="ja/">日本語</a>
-    <a class="btn btn-outline" href="en/">English</a>
+    <a id="btn-ja" class="btn" href="ja/">日本語</a>
+    <a id="btn-en" class="btn btn-outline" href="en/">English</a>
   </div>
 </main>
+<script>
+  (function() {
+    var lang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+    if (lang.indexOf('ja') === 0) {
+      var prompt = document.getElementById('ja-prompt');
+      var btnJa = document.getElementById('btn-ja');
+      if (prompt) { prompt.style.display = 'block'; }
+      if (btnJa) { btnJa.classList.add('btn-highlight'); }
+    }
+  })();
+</script>
 </body>
 </html>
