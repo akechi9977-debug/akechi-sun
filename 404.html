@@ -6,11 +6,62 @@
 <title>404 - ページが見つかりません / Page Not Found | AKECHI-SUN</title>
 <meta name="description" content="お探しのページは見つかりませんでした。 / The page you were looking for could not be found.">
 <meta name="robots" content="noindex, follow">
-<script>document.documentElement.classList.replace('no-js','js');</script>
+<!-- PREVIEW-ONLY: remove at launch -->
+<script>
+  (function () {
+    document.documentElement.classList.replace('no-js', 'js');
+    var p = window.location.pathname || '';
+    if (window.location.protocol.indexOf('http') === 0) {
+      var segs = p.split('/').filter(Boolean);
+      var base = '/';
+      if (segs.length > 0 && (segs[0] === 'akechi-site' || segs[0] === 'akechi-preview')) {
+        base = '/' + segs[0] + '/';
+      }
+      document.write('<base href="' + base + '">');
+    }
+  })();
+</script>
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#17324D">
+<style>
+  /* Embedded fallback styles guaranteeing 404 brand rendering under any nesting or no-JS */
+  :root {
+    --navy: #17324D;
+    --gold: #C69A43;
+    --gold-soft: #F7EFDF;
+    --text: #263238;
+    --muted: #526575;
+    --bg: #FFFFFF;
+    --bg-soft: #F2F5F7;
+    --line: #D8E0E5;
+    --radius: 6px;
+    --font-sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", Meiryo, system-ui, sans-serif;
+    --font-serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", Georgia, serif;
+  }
+  body { margin: 0; font-family: var(--font-sans); color: var(--text); background: var(--bg); line-height: 1.8; }
+  .wrap { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }
+  .site-header { border-bottom: 1px solid var(--line); background: #fff; padding: 12px 0; }
+  .header-top { display: flex; align-items: center; justify-content: space-between; }
+  .logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .08em; text-decoration: none; color: var(--navy); font-size: 1.15rem; }
+  .logo-mark { width: 28px; height: 28px; flex-shrink: 0; }
+  .lang-switch { font-size: 0.88rem; font-weight: 700; color: var(--navy); text-decoration: none; padding: 8px 12px; border-radius: var(--radius); border: 1px solid var(--line); min-height: 44px; display: inline-flex; align-items: center; }
+  .error-page { text-align: center; padding: 60px 20px; }
+  .error-code { font-size: 4.5rem; font-family: var(--font-serif); color: var(--navy); font-weight: 700; line-height: 1; margin: 0 0 12px; }
+  h1 { font-family: var(--font-serif); color: var(--navy); font-size: 1.8rem; margin: 0 0 16px; }
+  .error-sub { font-size: 1.05rem; color: var(--muted); margin-bottom: 28px; max-width: 36em; margin-left: auto; margin-right: auto; }
+  .lang-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; background: var(--navy); color: #fff; padding: 12px 28px; border-radius: 999px; text-decoration: none; font-weight: 700; min-height: 44px; border: 2px solid var(--navy); }
+  .btn:hover { background: #112538; border-color: var(--gold); }
+  .btn-outline { background: transparent; color: var(--navy); border: 2px solid var(--navy); }
+  .btn-outline:hover { background: var(--bg-soft); border-color: var(--gold); }
+  .site-footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted); font-size: 0.88rem; text-align: center; }
+  .site-footer a { color: var(--muted); text-decoration: underline; margin: 0 8px; }
+  .skip-link { position: absolute; top: -120px; left: 16px; background: var(--navy); color: #fff; padding: 10px 18px; border-radius: var(--radius); z-index: 9999; text-decoration: none; font-weight: 700; border: 2px solid var(--gold); }
+  .skip-link:focus { top: 16px; }
+</style>
 </head>
 <body>
 <a href="#main" class="skip-link">本文へスキップ / Skip to content</a>
@@ -18,7 +69,7 @@
 <header class="site-header">
   <div class="wrap">
     <div class="header-top">
-      <a class="logo" href="./">
+      <a class="logo" href="index.html">
         <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
           <path d="M 11 31 A 13 13 0 0 1 37 31" fill="none" stroke="#C69A43" stroke-width="3.5" stroke-linecap="round"/>
           <path d="M 16 31 A 8 8 0 0 1 32 31 Z" fill="#F7EFDF"/>
@@ -27,7 +78,7 @@
         <span>AKECHI-SUN</span>
       </a>
       <div class="header-right">
-        <a class="lang-switch" href="en/">English</a>
+        <a class="lang-switch" href="en/index.html">English</a>
       </div>
     </div>
   </div>
@@ -40,8 +91,8 @@
       <h1>ページが見つかりません<br><span style="font-size: 1.3rem; font-family: var(--font-sans); color: var(--muted); font-weight: 500;">Page Not Found</span></h1>
       <p class="error-sub">お探しのページは移動または削除されたか、URLが正しくない可能性があります。<br>The page you are looking for may have been moved, deleted, or the URL might be incorrect.</p>
       <div class="lang-buttons">
-        <a class="btn" href="ja/">日本語トップへ戻る</a>
-        <a class="btn btn-outline" href="en/">Go to English Home</a>
+        <a class="btn" href="ja/index.html">日本語トップへ戻る</a>
+        <a class="btn btn-outline" href="en/index.html">Go to English Home</a>
       </div>
     </div>
   </div>
