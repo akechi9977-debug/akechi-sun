@@ -11,11 +11,20 @@ This document is the internal English companion to `review/GUIDE_JA.md` for Retr
 
 The client review pack has been prepared for Phase P3 client review. It allows Akechi to review all 8 Japanese pages and answer the 5 outstanding business decisions without needing any technical tools or setup.
 
-The site is hosted with plain HTML/CSS, zero dependencies, and zero operational costs on GitHub Pages.
+The guide is written flexibly so Retro can share the site either as a **live Web Preview link** or as a **zip file** (`akechi-site-preview.zip`).
 
 ---
 
-## 2. Review Checklist Structure (Summary of Japanese Guide)
+## 2. Review Instructions Provided to Akechi
+
+- **Method A: Web Preview Link (Recommended)**
+  Akechi opens the URL directly on her phone or computer browser. No installation or setup required.
+- **Method B: ZIP File**
+  Akechi unzips `akechi-site-preview.zip` on her computer and double-clicks `index.html` (or `ja/index.html`) to open it directly in her default web browser.
+
+---
+
+## 3. Review Checklist Structure (Summary of Japanese Guide)
 
 Akechi is asked to verify each of the 8 Japanese pages:
 
@@ -30,7 +39,7 @@ Akechi is asked to verify each of the 8 Japanese pages:
 
 ---
 
-## 3. The 5 Open Business Decisions (Questionnaire Form)
+## 4. The 5 Open Business Decisions (Questionnaire Form)
 
 These correspond to the 5 TODO items intentionally maintained in the codebase:
 
@@ -42,9 +51,9 @@ These correspond to the 5 TODO items intentionally maintained in the codebase:
 
 ---
 
-## 4. Workflow for Retro
+## 5. Workflow for Retro
 
-1. **Timing**: Kaname and the project timeline schedule this review when ready (P3 phase).
-2. **Sharing**: When ready, you can forward the text of `review/GUIDE_JA.md` directly to Akechi via LINE or email, or attach the file.
-3. **Batch Collection**: Akechi fills out the answer template in one message or Google Doc.
-4. **Applying Changes**: Once received, the answers can be applied in one clean commit batch (Phase P4), resolving all TODO items safely.
+1. **Format Choice**: Decide whether to send Akechi the live preview URL (from `akechi-preview`) or `dist/akechi-site-preview.zip`.
+2. **Sharing**: Forward `review/GUIDE_JA.md` (or copy its text into a message/email) along with the link or zip.
+3. **Batch Collection**: Akechi fills out the answer template in one single reply.
+4. **Applying Changes**: Once received, the answers are applied in one clean commit batch (Phase P4), resolving all 29 TODO items safely.
