@@ -26,7 +26,20 @@
 
 Replace the placeholder base URL `https://retro099.github.io/akechi-site/` (or `akechi-preview/`) with Akechi's official final URL (e.g. `https://<akechi-username>.github.io/` or her custom domain `https://akechi-sun.jp/`).
 
-### Files containing the domain placeholder to update:
+### Automated Single-Command Production Build (Recommended)
+You can execute the automated build script to prepare the clean production files:
+```bash
+python scripts/publish.py --target production --base-url "https://<akechi-username>.github.io/"
+```
+This script automatically:
+1. Replaces all placeholder URLs with her official production URL across HTML files and `sitemap.xml`.
+2. Strips all `<!-- PREVIEW-ONLY: remove at launch -->` tags and `<meta name="robots" content="noindex, nofollow">` directives.
+3. Rewrites `robots.txt` to `Allow: /` with the official production sitemap URL.
+4. Generates production root-relative links in `404.html` so it renders seamlessly with or without JavaScript.
+
+---
+
+### Manual Verification Checklist (Files containing the domain placeholder):
 1. `robots.txt`:
    - `Sitemap: https://<final-domain>/sitemap.xml`
 2. `sitemap.xml`:
