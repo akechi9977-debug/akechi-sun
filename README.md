@@ -46,3 +46,16 @@ Each language has the same 8 pages:
 
 ## Publishing (later)
 Once it's approved: transfer the repo to Akechi, make it public, and turn on Pages under Settings > Pages, from `main` and `/ (root)`. It goes live at `https://<her-username>.github.io/akechi-site/`.
+
+## Building Client Preview Package
+To build a clean client-preview zip package containing only public website files (excluding `.git`, `review/`, internal docs, and scripts):
+- **PowerShell (Windows):**
+  ```powershell
+  pwsh -ExecutionPolicy Bypass -File scripts/build-preview-zip.ps1
+  ```
+- **Python (Cross-Platform):**
+  ```bash
+  python scripts/build_preview_zip.py
+  ```
+This generates `dist/akechi-site-preview.zip` (ignored by git), ready to be shared with Akechi or opened locally via `file://`.
+
