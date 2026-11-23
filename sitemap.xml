@@ -4,7 +4,7 @@
   <!-- Root Language Chooser -->
   <url>
     <loc>https://retro099.github.io/akechi-site/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retro099.github.io/akechi-site/"/>
@@ -15,7 +15,7 @@
   <!-- Japanese Pages -->
   <url>
     <loc>https://retro099.github.io/akechi-site/ja/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retro099.github.io/akechi-site/"/>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://retro099.github.io/akechi-site/ja/about.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/about.html"/>
     <changefreq>monthly</changefreq>
@@ -32,15 +32,31 @@
   </url>
   <url>
     <loc>https://retro099.github.io/akechi-site/ja/lessons.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/lessons.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/lessons.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://retro099.github.io/akechi-site/ja/materials.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/materials.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/materials.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://retro099.github.io/akechi-site/ja/support.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/support.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://retro099.github.io/akechi-site/ja/prices.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/prices.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/prices.html"/>
     <changefreq>monthly</changefreq>
@@ -48,7 +64,7 @@
   </url>
   <url>
     <loc>https://retro099.github.io/akechi-site/ja/trial.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/trial.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/trial.html"/>
     <changefreq>monthly</changefreq>
@@ -56,15 +72,31 @@
   </url>
   <url>
     <loc>https://retro099.github.io/akechi-site/ja/policy.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/policy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/policy.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://retro099.github.io/akechi-site/ja/terms-materials.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/terms-materials.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/terms-materials.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://retro099.github.io/akechi-site/ja/tokushoho.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/tokushoho.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/tokushoho.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://retro099.github.io/akechi-site/ja/faq.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/faq.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/faq.html"/>
     <changefreq>monthly</changefreq>
@@ -72,7 +104,7 @@
   </url>
   <url>
     <loc>https://retro099.github.io/akechi-site/ja/contact.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/contact.html"/>
     <changefreq>monthly</changefreq>
@@ -82,7 +114,7 @@
   <!-- English Pages -->
   <url>
     <loc>https://retro099.github.io/akechi-site/en/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retro099.github.io/akechi-site/"/>
@@ -91,7 +123,7 @@
   </url>
   <url>
     <loc>https://retro099.github.io/akechi-site/en/about.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/about.html"/>
     <changefreq>monthly</changefreq>
@@ -99,15 +131,31 @@
   </url>
   <url>
     <loc>https://retro099.github.io/akechi-site/en/lessons.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/lessons.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/lessons.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://retro099.github.io/akechi-site/en/materials.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/materials.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/materials.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://retro099.github.io/akechi-site/en/support.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/support.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://retro099.github.io/akechi-site/en/prices.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/prices.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/prices.html"/>
     <changefreq>monthly</changefreq>
@@ -115,7 +163,7 @@
   </url>
   <url>
     <loc>https://retro099.github.io/akechi-site/en/trial.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/trial.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/trial.html"/>
     <changefreq>monthly</changefreq>
@@ -123,15 +171,31 @@
   </url>
   <url>
     <loc>https://retro099.github.io/akechi-site/en/policy.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/policy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/policy.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://retro099.github.io/akechi-site/en/terms-materials.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/terms-materials.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/terms-materials.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://retro099.github.io/akechi-site/en/tokushoho.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/tokushoho.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/tokushoho.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://retro099.github.io/akechi-site/en/faq.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/faq.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/faq.html"/>
     <changefreq>monthly</changefreq>
@@ -139,7 +203,7 @@
   </url>
   <url>
     <loc>https://retro099.github.io/akechi-site/en/contact.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://retro099.github.io/akechi-site/ja/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://retro099.github.io/akechi-site/en/contact.html"/>
     <changefreq>monthly</changefreq>

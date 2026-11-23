@@ -102,23 +102,17 @@ def main():
                 content = content.replace('href="assets/css/style.css"', 'href="/akechi-preview/assets/css/style.css"')
                 content = content.replace('href="assets/img/favicon.svg"', 'href="/akechi-preview/assets/img/favicon.svg"')
                 content = content.replace('href="assets/img/apple-touch-icon.png"', 'href="/akechi-preview/assets/img/apple-touch-icon.png"')
-                content = content.replace('href="index.html"', 'href="/akechi-preview/index.html"')
-                content = content.replace('href="ja/index.html"', 'href="/akechi-preview/ja/index.html"')
-                content = content.replace('href="en/index.html"', 'href="/akechi-preview/en/index.html"')
-                content = content.replace('href="ja/policy.html"', 'href="/akechi-preview/ja/policy.html"')
-                content = content.replace('href="ja/contact.html"', 'href="/akechi-preview/ja/contact.html"')
                 content = content.replace('href="site.webmanifest"', 'href="/akechi-preview/site.webmanifest"')
+                for p in ['index.html', 'ja/index.html', 'en/index.html', 'ja/lessons.html', 'ja/materials.html', 'ja/support.html', 'ja/prices.html', 'ja/trial.html', 'ja/about.html', 'ja/policy.html', 'ja/contact.html', 'ja/terms-materials.html', 'ja/tokushoho.html']:
+                    content = content.replace(f'href="{p}"', f'href="/akechi-preview/{p}"')
             else:
                 # Production uses domain root paths
                 content = content.replace('href="assets/css/style.css"', 'href="/assets/css/style.css"')
                 content = content.replace('href="assets/img/favicon.svg"', 'href="/assets/img/favicon.svg"')
                 content = content.replace('href="assets/img/apple-touch-icon.png"', 'href="/assets/img/apple-touch-icon.png"')
-                content = content.replace('href="index.html"', 'href="/index.html"')
-                content = content.replace('href="ja/index.html"', 'href="/ja/index.html"')
-                content = content.replace('href="en/index.html"', 'href="/en/index.html"')
-                content = content.replace('href="ja/policy.html"', 'href="/ja/policy.html"')
-                content = content.replace('href="ja/contact.html"', 'href="/ja/contact.html"')
                 content = content.replace('href="site.webmanifest"', 'href="/site.webmanifest"')
+                for p in ['index.html', 'ja/index.html', 'en/index.html', 'ja/lessons.html', 'ja/materials.html', 'ja/support.html', 'ja/prices.html', 'ja/trial.html', 'ja/about.html', 'ja/policy.html', 'ja/contact.html', 'ja/terms-materials.html', 'ja/tokushoho.html']:
+                    content = content.replace(f'href="{p}"', f'href="/{p}"')
 
         with open(hf, 'w', encoding='utf-8', newline='\n') as f:
             f.write(content)
