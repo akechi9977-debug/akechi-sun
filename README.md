@@ -6,32 +6,37 @@ The website for Akechi's online Japanese lessons. It is plain HTML and CSS with 
 
 ## Status
 - Staging repo, owned by Retro099. Private for now.
-- It moves to Akechi's own GitHub account once she approves it, and Retro stays on as a collaborator who pushes changes.
-- The `setup` branch has the skeleton. `main` stays clean until review.
-- Akechi reviews it from **Dec 7, 2026** (she is busy Dec 1 to 4).
+- Akechi's `Q1–Q11` answers are applied on branch `t014-akechi-answers`, and preview is published to `Retro099/akechi-preview` (`https://retro099.github.io/akechi-preview/`).
+- Next step: Akechi creates her GitHub account/repo using `review/GITHUB_SETUP_GUIDE_JA.md`, adds `Retro099` as collaborator, and production files are pushed to her repo for `akechi-sun.com`.
 
 ## Structure
 ```
 index.html          language chooser (日本語 / English)
-ja/                 8 Japanese pages
-en/                 8 English pages
+ja/                 12 Japanese pages
+en/                 12 English pages
+404.html            bilingual error page
 assets/css/style.css  one shared stylesheet
+assets/js/nav.js    progressive-enhancement mobile menu
 assets/img/         illustrations (no photos)
-PLAN.md             page map, content sources, open issues
+PLAN.md             page map, confirmed decisions, launch steps
 ```
 
-Each language has the same 8 pages:
+Each language has the same 12 pages:
 
 | Page | ja | en |
 |---|---|---|
 | Home | ja/index.html | en/index.html |
+| Japanese Lessons | ja/lessons.html | en/lessons.html |
+| Learning Materials | ja/materials.html | en/materials.html |
+| Learning Support | ja/support.html | en/support.html |
 | About | ja/about.html | en/about.html |
-| Lessons | ja/lessons.html | en/lessons.html |
+| Contact | ja/contact.html | en/contact.html |
 | Prices | ja/prices.html | en/prices.html |
 | Free trial and booking | ja/trial.html | en/trial.html |
-| Policies (cancellation, payment) | ja/policy.html | en/policy.html |
+| Policies (cancellation, payment, privacy) | ja/policy.html | en/policy.html |
+| Materials Terms of Service | ja/terms-materials.html | en/terms-materials.html |
+| Specified Commercial Transactions Act | ja/tokushoho.html | en/tokushoho.html |
 | FAQ | ja/faq.html | en/faq.html |
-| Contact | ja/contact.html | en/contact.html |
 
 ## How to edit
 1. Edit the HTML file you need. Every page shares `assets/css/style.css`.

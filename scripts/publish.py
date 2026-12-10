@@ -28,6 +28,8 @@ def parse_args():
                         help="Source repository directory")
     parser.add_argument("--dest", default=None,
                         help="Destination directory (default: ../akechi-preview for preview)")
+    parser.add_argument("--cname", default=None,
+                        help="Optional custom domain for GitHub Pages CNAME file (production only)")
     return parser.parse_args()
 
 def main():
@@ -103,7 +105,7 @@ def main():
                 content = content.replace('href="assets/img/favicon.svg"', 'href="/akechi-preview/assets/img/favicon.svg"')
                 content = content.replace('href="assets/img/apple-touch-icon.png"', 'href="/akechi-preview/assets/img/apple-touch-icon.png"')
                 content = content.replace('href="site.webmanifest"', 'href="/akechi-preview/site.webmanifest"')
-                for p in ['index.html', 'ja/index.html', 'en/index.html', 'ja/lessons.html', 'ja/materials.html', 'ja/support.html', 'ja/prices.html', 'ja/trial.html', 'ja/about.html', 'ja/policy.html', 'ja/contact.html', 'ja/terms-materials.html', 'ja/tokushoho.html']:
+                for p in ['index.html', 'ja/index.html', 'en/index.html', 'ja/lessons.html', 'ja/materials.html', 'ja/support.html', 'ja/prices.html', 'ja/trial.html', 'ja/about.html', 'ja/faq.html', 'ja/policy.html', 'ja/contact.html', 'ja/terms-materials.html', 'ja/tokushoho.html']:
                     content = content.replace(f'href="{p}"', f'href="/akechi-preview/{p}"')
             else:
                 # Production uses domain root paths
@@ -111,7 +113,7 @@ def main():
                 content = content.replace('href="assets/img/favicon.svg"', 'href="/assets/img/favicon.svg"')
                 content = content.replace('href="assets/img/apple-touch-icon.png"', 'href="/assets/img/apple-touch-icon.png"')
                 content = content.replace('href="site.webmanifest"', 'href="/site.webmanifest"')
-                for p in ['index.html', 'ja/index.html', 'en/index.html', 'ja/lessons.html', 'ja/materials.html', 'ja/support.html', 'ja/prices.html', 'ja/trial.html', 'ja/about.html', 'ja/policy.html', 'ja/contact.html', 'ja/terms-materials.html', 'ja/tokushoho.html']:
+                for p in ['index.html', 'ja/index.html', 'en/index.html', 'ja/lessons.html', 'ja/materials.html', 'ja/support.html', 'ja/prices.html', 'ja/trial.html', 'ja/about.html', 'ja/faq.html', 'ja/policy.html', 'ja/contact.html', 'ja/terms-materials.html', 'ja/tokushoho.html']:
                     content = content.replace(f'href="{p}"', f'href="/{p}"')
 
         with open(hf, 'w', encoding='utf-8', newline='\n') as f:
@@ -126,13 +128,18 @@ def main():
         with open(sitemap_path, 'w', encoding='utf-8', newline='\n') as f:
             f.write(s_content)
 
-    # 6. Process robots.txt
+    # 6. Process robots.txt & optional CNAME
     robots_path = os.path.join(dest_dir, "robots.txt")
     with open(robots_path, 'w', encoding='utf-8', newline='\n') as f:
         if args.target == "preview":
             f.write("User-agent: *\nDisallow: /\n")
         else:
             f.write(f"User-agent: *\nAllow: /\n\nSitemap: {base_url}sitemap.xml\n")
+
+    if args.target == "production" and args.cname:
+        cname_path = os.path.join(dest_dir, "CNAME")
+        with open(cname_path, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(args.cname.strip() + "\n")
 
     print(f"Build complete. All files written to: {dest_dir}")
 
