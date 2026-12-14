@@ -99,8 +99,12 @@ def test_pages():
 
             if not parser.has_viewport:
                 errors.append(f"Missing viewport meta tag: {rel_path}")
-            if not parser.has_robots:
-                errors.append(f"Missing robots meta tag: {rel_path}")
+            if parser.has_robots:
+                errors.append(f"Unexpected robots meta tag on production page: {rel_path}")
+            if "G-S8ZEZG26GW" not in content:
+                errors.append(f"Missing GA4 tag G-S8ZEZG26GW: {rel_path}")
+            if "retro099.github.io" in content:
+                errors.append(f"Preview URL retro099.github.io still present: {rel_path}")
             if parser.unwrapped_tables > 0:
                 errors.append(f"Found {parser.unwrapped_tables} table(s) not wrapped in .table-wrap: {rel_path}")
 
