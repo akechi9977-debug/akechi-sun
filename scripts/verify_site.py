@@ -23,6 +23,7 @@ EXPECTED_PAGES = [
     "lessons.html",
     "materials.html",
     "support.html",
+    "articles.html",
     "prices.html",
     "trial.html",
     "policy.html",
