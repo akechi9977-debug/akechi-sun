@@ -705,6 +705,53 @@ details p {
   color: var(--navy);
 }
 
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  text-align: left;
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1.25fr 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+.footer-grid p {
+  margin: 0 0 8px;
+  max-width: none;
+}
+
+.footer-grid a {
+  margin: 0;
+}
+
+.footer-heading {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0 0 10px;
+}
+
+.footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-links-list a {
+  text-decoration: none;
+}
+
+.footer-links-list a:hover {
+  text-decoration: underline;
+}
+
 /* ==========================================================================
    Root Language Chooser Page
    ========================================================================== */
