@@ -642,6 +642,7 @@ details p {
   font-size: 0.95rem;
   min-height: 44px;
   border: 2px solid var(--navy);
+  margin: 6px 10px 6px 0;
   transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s;
   cursor: pointer;
   font-family: var(--font-sans);
