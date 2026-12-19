@@ -753,6 +753,34 @@ details p {
   text-decoration: underline;
 }
 
+/* Horizontal scrollable Student Voices */
+.voices-scroll {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 16px;
+  padding: 4px 0 14px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.voices-scroll .card {
+  flex: 0 0 84%;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+}
+
+.voices-scroll .card .note {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+@media (min-width: 768px) {
+  .voices-scroll .card {
+    flex: 0 0 310px;
+  }
+}
+
 /* ==========================================================================
    Root Language Chooser Page
    ========================================================================== */
