@@ -211,7 +211,7 @@
   </url>
   <url>
     <loc>https://akechi-sun.com/ja/articles.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://akechi-sun.com/ja/articles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://akechi-sun.com/en/articles.html"/>
     <changefreq>weekly</changefreq>
@@ -219,7 +219,7 @@
   </url>
   <url>
     <loc>https://akechi-sun.com/en/articles.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://akechi-sun.com/ja/articles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://akechi-sun.com/en/articles.html"/>
     <changefreq>weekly</changefreq>
@@ -228,6 +228,12 @@
   <url>
     <loc>https://akechi-sun.com/en/article-jlpt-n1-reading-traps.html</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://akechi-sun.com/en/article-jlpt-n1-reading-trap-1-reversed-logic.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
